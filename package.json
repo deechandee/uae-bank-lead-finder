@@ -1,0 +1,15 @@
+{
+  "name": "uae-bank-lead-finder",
+  "version": "1.0.0",
+  "description": "UAE Corporate Bank Account Daily Lead Finder (FB & IG Comment Scraper + Gemini AI)",
+  "private": true,
+  "scripts": {
+    "install:all": "npm --prefix backend install && npm --prefix frontend install",
+    "dev:backend": "npm --prefix backend run dev",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "start:backend": "npm --prefix backend start",
+    "build:frontend": "npm --prefix frontend run build",
+    "seed": "npm --prefix backend run seed",
+    "test": "npm --prefix backend test"
+  }
+}
